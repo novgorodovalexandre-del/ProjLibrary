@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block title %}Список книг{% endblock %}
+
+{% block content %}
+    <div class="book-list">
+        <h2>Список книг</h2>
+
+        {% if books %}
+            <ul class="books">
+                {% for book in books %}
+                    <li class="book-item">
+                        <h3>{{ book.title }}</h3>
+                        <p><strong>Автор:</strong> {{ book.author }}</p>
+                        <p><strong>Жанр:</strong> {{ book.genre }}</p>
+                        <p><strong>Год издания:</strong> {{ book.year }}</p>
+                        <a href="{% url 'book_detail' book.id %}">Подробнее</a>
+                    </li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <p>Книги не найдены.</p>
+        {% endif %}
+    </div>
+{% endblock %}

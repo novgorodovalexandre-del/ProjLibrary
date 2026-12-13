@@ -1,0 +1,87 @@
+/* Базовые настройки страницы */
+body {
+    font-family: Arial, sans-serif; /* Простой стандартный шрифт */
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Шапка сайта */
+header {
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 24px;
+    margin: 0 0 10px 0;
+}
+
+nav a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Контейнер для списка книг */
+.book-list {
+    margin-top: 20px;
+}
+
+/* Карточка одной книги в списке */
+.book-item {
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #dddddd; /* Простая серая рамка */
+    background-color: #fafafa; /* Очень светлый серый фон */
+}
+
+.book-item h3 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.book-item p {
+    margin: 5px 0;
+}
+
+.book-item a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.book-item a:hover {
+    text-decoration: underline;
+}
+
+/* Карточка детальной страницы книги */
+.book-card {
+    padding: 20px;
+    border: 1px solid #dddddd;
+    background-color: #fafafa;
+}
+
+/* Цена */
+.price-tag {
+    color: #008000; /* Простой зеленый цвет, без лишних эффектов */
+    font-weight: bold;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #dddddd;
+}
+
+/* Подвал */
+footer {
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px solid #cccccc;
+    color: #666666;
+    font-size: 14px;
+}

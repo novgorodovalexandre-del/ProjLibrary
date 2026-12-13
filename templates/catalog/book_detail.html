@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% load book_filters %}
+
+{% block content %}
+    <!-- Обертка с классом book-card (даст белый фон и тень) -->
+    <div class="book-card">
+        <h1>{{ book.title }}</h1>
+        <p><strong>Автор:</strong> {{ book.author }}</p>
+        <p><strong>Жанр:</strong> {{ book.genre }}</p>
+        <p><strong>Год издания:</strong> {{ book.year }}</p>
+
+        <!-- Класс price-tag (даст зеленый цвет) -->
+        <p class="price-tag">Цена: {{ book.price|format_price }}</p>
+    </div>
+{% endblock %}

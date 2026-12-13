@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}Породы собак{% endblock %}
+{% block content %}
+<h2>Практика №2 — Dog API</h2>
+<form method="get">
+    <label for="breeds">Введите породы через запятую:</label>
+    <input id="breeds" name="breeds" value="{{ query }}"
+           placeholder="african, chow, dingo" required>
+    <button type="submit">Показать фотографии</button>
+</form>
+{% for error in errors %}<p>{{ error }}</p>{% endfor %}
+{% for image in images %}
+    <div class="book-card">
+        <h3>{{ image.breed }}</h3>
+        <img src="{{ image.url }}" alt="{{ image.breed }}" width="300">
+    </div>
+{% endfor %}
+<h3>Список пород</h3>
+<ol>
+    {% for breed in breeds %}<li>{{ breed }}</li>{% endfor %}
+</ol>
+{% endblock %}
